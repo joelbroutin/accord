@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "accord",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "accord",
+      "database_id": "REMPLACER_PAR_L_ID_DONNE_PAR_WRANGLER",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "routes": [{ "pattern": "accord.joelbroutin.fr", "custom_domain": true }],
+  "observability": { "enabled": true }
+}
