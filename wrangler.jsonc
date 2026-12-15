@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "accord",
-      "database_id": "REMPLACER_PAR_L_ID_DONNE_PAR_WRANGLER",
+      "database_id": "e6661e1c-be2c-44ee-8765-98f09bbd4825",
       "migrations_dir": "migrations"
     }
   ],
